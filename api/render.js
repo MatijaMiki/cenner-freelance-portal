@@ -20,6 +20,8 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { API_BASE, fetchJson } from './_lib/upstream.js';
+// The page's own text for the first byte (lib/md/html.ts, bundled by scripts/build-md.mjs).
+import { htmlBodyFor } from './_md/bundle.mjs';
 
 const SITE = 'https://cenner.hr';
 const OG_IMAGE = `${SITE}/og-image.png`;
@@ -311,7 +313,19 @@ export default async function handler(req, res) {
     return res.status(404).send(buildNoIndex(shell, 'Stranica nije pronađena | Cenner'));
   }
 
+  let html = buildHead(shell, meta);
+
+  // Swap the shell's homepage copy for this listing's or profile's own text, built from its
+  // markdown version, so crawlers and AI fetchers that don't run JavaScript read the real page.
+  // Best effort: on any failure the page still ships with its head, as before.
+  try {
+    const body = await htmlBodyFor(new URL(meta.canonical).pathname);
+    if (body) html = html.replace(/<main style="max-width:1100px[\s\S]*?<\/main>/, () => body);
+  } catch (err) {
+    console.error('[render] page text failed:', type, id, err.message);
+  }
+
   // CDN-cached so crawl traffic doesn't turn into a function invocation per hit.
   res.setHeader('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=86400');
-  return res.status(200).send(buildHead(shell, meta));
+  return res.status(200).send(html);
 }

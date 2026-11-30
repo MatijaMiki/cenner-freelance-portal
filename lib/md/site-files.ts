@@ -25,7 +25,7 @@ export const SITE = {
 
 const pct = (id: string) => `${priceItem(id).price}%`;
 
-function keyFacts(): string {
+export function keyFacts(): string {
   return [
     `Founded ${COMPANY.founded} in ${COMPANY.city}, Croatia, by ${COMPANY.owner} (${COMPANY.legalName}, MB ${COMPANY.mb}, ${companyAddress}).`,
     `Freelancer plans: Free, Pro ${eur(priceItem('plan-pro').price)}/month, Ultra ${eur(priceItem('plan-ultra').price)}/month, Enterprise ${eur(priceItem('plan-enterprise').price)}/month; Cenner's commission per delivered project is ${pct('commission-free')}, ${pct('commission-pro')}, ${pct('commission-ultra')} and ${pct('commission-enterprise')} respectively. Buyers pay a ${pct('buyer-fee')} service fee.`,

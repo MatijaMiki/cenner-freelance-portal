@@ -35,6 +35,8 @@ import { sortedBlogPosts, faqJsonLd } from '../content/blog/posts.mjs';
 import { matchMdRoute, mdPathOf } from '../lib/md/routes.mjs';
 import { AI_SUMMARIES } from '../lib/md/summaries.mjs';
 import { alternatesFor, isTranslated, localizedPath, HTML_LANG, OG_LOCALE } from '../lib/langRoutes.mjs';
+// Built by scripts/build-md.mjs, which `npm run build` runs before this script.
+import { htmlBodyFor, englishBodyFor } from '../api/_md/bundle.mjs';
 import { pxToRem } from '../lib/viewportScale.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -364,28 +366,6 @@ const EN_META = {
   },
 };
 
-/** The first-byte text of an English page without a body of its own: what it is and where to go. */
-function englishBody(title, description) {
-  const link = 'color:#5d6470;margin-right:16px;';
-  return `<main style="max-width:1100px;margin:0 auto;padding:80px 24px;color:#0b0c0e;font-family:Inter,sans-serif;">
-        <h1 style="font-size:48px;font-weight:800;line-height:1.05;margin:0 0 24px;">${escapeText(title.replace(/ \| Cenner$/, ''))}</h1>
-        <p style="font-size:18px;line-height:1.6;color:#5d6470;max-width:720px;margin:0 0 40px;">${escapeText(description)}</p>
-        <p style="margin-top:48px;">
-          <a href="/en/marketplace" style="display:inline-block;background:#002ca5;color:#fff;padding:14px 28px;text-decoration:none;font-weight:700;">Browse the marketplace</a>
-          &nbsp;
-          <a href="/en/services" style="display:inline-block;border:2px solid #0b0c0e;color:#0b0c0e;padding:14px 28px;text-decoration:none;font-weight:700;">See our services</a>
-        </p>
-        <nav aria-label="Main navigation" style="margin-top:64px;font-size:14px;color:#5d6470;">
-          <a href="/en/marketplace" style="${link}">Marketplace</a>
-          <a href="/en/services" style="${link}">Services</a>
-          <a href="/en/about" style="${link}">About</a>
-          <a href="/en/about#kontakt" style="${link}">Contact</a>
-          <a href="/en/subscription" style="${link}">Pricing</a>
-          <a href="/" style="color:#5d6470;" hreflang="hr">Hrvatski</a>
-        </nav>
-      </main>`;
-}
-
 /** A route as its /en shell: English head where translated, else the Croatian one pointing home. */
 function englishRoute(route) {
   const meta = EN_META[route.path];
@@ -399,8 +379,9 @@ function englishRoute(route) {
     lang: 'EN',
     title,
     description,
-    // blog posts, ranwhat and Stenvakt keep their own page text; the rest get an English one
-    body: route.body || englishBody(title, description),
+    // blog posts, ranwhat and Stenvakt keep their own page text; the rest get an English one with
+    // the key facts and prices (lib/md/html.ts), not the Croatian text baked in by withPageText()
+    body: route.ownBody ? route.body : englishBodyFor(title, description),
   };
 }
 
@@ -518,6 +499,25 @@ function buildRouteHtml(shell, route) {
   return html;
 }
 
+/**
+ * Routes without hand-written page text get their markdown version's text as HTML (lib/md/html.ts),
+ * so the first byte carries the page's real copy and prices instead of the homepage shell copy.
+ * API-backed pages (marketplace, community) fall back to the shell copy if the API can't be reached.
+ */
+async function withPageText(routes) {
+  for (const route of routes) {
+    route.ownBody = Boolean(route.body);
+    if (route.body || route.noIndex) continue;
+    try {
+      const body = await htmlBodyFor(route.path);
+      if (body) route.body = body;
+      else console.warn(`  prerender: ${route.path} has no markdown version; keeps the shell text`);
+    } catch (err) {
+      console.warn(`  prerender: ${route.path} page text skipped (${err.message})`);
+    }
+  }
+}
+
 async function main() {
   const shellPath = join(DIST, 'index.html');
   let shell;
@@ -526,6 +526,8 @@ async function main() {
   } catch {
     throw new Error(`prerender: ${shellPath} not found — run \`vite build\` first.`);
   }
+
+  await withPageText(ROUTES);
 
   // '/' writes dist/index.html — the very file `shell` was read from above. The read
   // already happened, so this cannot contaminate the other routes, but process it last
