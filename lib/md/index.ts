@@ -78,3 +78,5 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
     });
   }
 }
+
+export { htmlBodyFor, englishBodyFor, pageToHtml } from './html';

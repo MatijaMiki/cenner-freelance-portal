@@ -7,6 +7,7 @@
 
 import { seoRegions } from './seo-regions.mjs';
 import { gapPages } from './gap-pages.mjs';
+import { aeoPages } from './aeo-pages.mjs';
 
 // ---- service landing pages ----
 export const services = [
@@ -396,6 +397,7 @@ export const services = [
   // Regional SEO pages (content/landing/seo-regions.mjs).
   ...seoRegions,
   ...gapPages,
+  ...aeoPages,
 ];
 
 // ---- city landing pages ----
