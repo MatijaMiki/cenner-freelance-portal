@@ -62,7 +62,11 @@ const PROJECTS: Project[] = [
     desc: 'A small Mac tool: send an Instagram reel about a Claude skill or a GitHub repo to a spare account, and your Mac works out what it shows, asks you in the DM and installs it when you reply yes.',
     bg: '#2f6df6', fg: '#ffffff',
     palette: ['#0a0a0a', '#2f7cf6', '#22c3c9', '#c8f560', '#ffd23f'] },
-];
+
+  { id: 'stupac', title: 'Stupac', url: 'https://stupac.cenner.hr', badges: ['In active development', 'A Cenner project'], category: 'Our product · News reader',
+    desc: 'A news reader for Croatia with no ads and no pop-ups: the stories from 18 Croatian publishers in one calm column, with the article text pulled out so you can simply read it.',
+    bg: '#ff4a1f', fg: '#18191b',
+    palette: ['#18191b', '#ff4a1f', '#eff0f1', '#9c9ea3', '#222427'] },];
 
 /** Hue of a #rrggbb colour, 0–360. */
 function hue(hex: string) {
