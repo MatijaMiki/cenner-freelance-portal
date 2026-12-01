@@ -53,9 +53,20 @@ export const BLOG_POSTS = [
     ],
     services: ['izrada-web-stranica', 'wordpress-izrada'],
     publishedAt: '2026-10-23',
-    updatedAt: '2026-11-16',
+    updatedAt: '2026-12-01',
     author: 'Cenner',
-    content: `Ponude za istu web stranicu znaju se razlikovati i po nekoliko puta, a iz njih rijetko jasno piše što zapravo dobivaš. Većina malih firmi i obrta ne treba "najbolju web stranicu na svijetu". Treba stranicu koja se brzo otvara na mobitelu, jasno kaže što radiš i gdje si, i kupcu omogućuje da te nazove, pošalje upit ili rezervira termin. Sve ostalo je dodatak koji ima smisla tek kad osnova radi.
+    content: `**Koliko košta izrada web stranice u Hrvatskoj (prosinac 2026.):**
+
+| Vrsta stranice | Okvirna cijena |
+|---|---|
+| Jednostavna predstavljajuća stranica obrta ili male firme | 300 € do 800 € |
+| Korporativna stranica s više podstranica i CMS-om | 800 € do 2.500 € |
+| Web shop ili složenija web aplikacija | 2.000 € do 10.000 € i više |
+| Cenner tim: jednostavna web stranica / WordPress | od ${C('studio-web-stranice')} / od ${C('studio-wordpress')} |
+
+Uz izradu računaj domenu i hosting (nekoliko desetaka eura godišnje) i, ako ga želiš, održavanje. Ispod je što ti zaista treba i kako usporediti ponude.
+
+Ponude za istu web stranicu znaju se razlikovati i po nekoliko puta, a iz njih rijetko jasno piše što zapravo dobivaš. Većina malih firmi i obrta ne treba "najbolju web stranicu na svijetu". Treba stranicu koja se brzo otvara na mobitelu, jasno kaže što radiš i gdje si, i kupcu omogućuje da te nazove, pošalje upit ili rezervira termin. Sve ostalo je dodatak koji ima smisla tek kad osnova radi.
 
 Ovaj vodič prolazi cijeli put: od toga što ti zaista treba, preko izbora tehnologije i sedam koraka izrade, do pitanja koja trebaš postaviti prije nego što nekome platiš.
 
@@ -280,8 +291,20 @@ Ako trebaš razvoj aplikacije, integraciju ili automatizaciju, pogledaj i [uslug
     ],
     services: ['seo-optimizacija', 'digitalni-marketing'],
     publishedAt: '2026-10-23',
+    updatedAt: '2026-12-01',
     author: 'Cenner',
-    content: `Kad pitaš za cijenu SEO optimizacije, možeš dobiti tri ponude koje se razlikuju nekoliko puta, a sve se zovu isto. Razlog nije (samo) pohlepa: pod "SEO" se prodaju vrlo različiti poslovi. Ovaj članak objašnjava što zapravo plaćaš, o čemu ovisi cijena i kako odabrati SEO stručnjaka, konzultanta ili agenciju.
+    content: `**Kratki odgovor (cijene u Hrvatskoj, prosinac 2026.):**
+
+| SEO usluga | Okvirna cijena |
+|---|---|
+| Jednokratni SEO audit s preporukama | 200 € do 600 € |
+| Mjesečni paket za malu web stranicu | 300 € do 800 € mjesečno |
+| Veći web shopovi i nacionalne kampanje | od 1.000 € mjesečno |
+| Cennerova jednokratna SEO i AI provjera | ${C('studio-seo-provjera')} |
+
+Ispod je objašnjenje zašto se ponude toliko razlikuju i kako odabrati stručnjaka.
+
+Kad pitaš za cijenu SEO optimizacije, možeš dobiti tri ponude koje se razlikuju nekoliko puta, a sve se zovu isto. Razlog nije (samo) pohlepa: pod "SEO" se prodaju vrlo različiti poslovi. Ovaj članak objašnjava što zapravo plaćaš, o čemu ovisi cijena i kako odabrati SEO stručnjaka, konzultanta ili agenciju.
 
 Usput, i ovaj blog nastao je iz SEO posla: pogledali smo u Google Search Consoleu za koje pretrage se Cenner pojavljuje, a pitanja o cijeni SEO-a bila su među onima s najviše prikaza.
 
