@@ -64,7 +64,7 @@ const PROJECTS: Project[] = [
     palette: ['#0a0a0a', '#2f7cf6', '#22c3c9', '#c8f560', '#ffd23f'] },
 
   { id: 'samovijesti', title: 'Samo vijesti', url: 'https://samovijesti.cenner.hr', badges: ['In active development', 'A Cenner project'], category: 'Our product · News reader',
-    desc: 'Croatian news without the ads. Most Croatian news sites are so swamped with ads and pop-ups that the stories are hard to read, so this puts the stories of 18 Croatian publishers in one calm column, with no ads and no tracking.',
+    desc: 'Croatian news without the ads. Most Croatian news sites are so swamped with ads and pop-ups that the stories are hard to read, so this puts the stories of 14 Croatian publishers in one calm column, with no ads and no tracking.',
     bg: '#ff4a1f', fg: '#18191b',
     palette: ['#18191b', '#ff4a1f', '#eff0f1', '#9c9ea3', '#222427'] },];
 
