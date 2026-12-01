@@ -63,8 +63,8 @@ const PROJECTS: Project[] = [
     bg: '#2f6df6', fg: '#ffffff',
     palette: ['#0a0a0a', '#2f7cf6', '#22c3c9', '#c8f560', '#ffd23f'] },
 
-  { id: 'stupac', title: 'Stupac', url: 'https://stupac.cenner.hr', badges: ['In active development', 'A Cenner project'], category: 'Our product · News reader',
-    desc: 'A news reader for Croatia with no ads and no pop-ups: the stories from 18 Croatian publishers in one calm column, with the article text pulled out so you can simply read it.',
+  { id: 'samovijesti', title: 'Samo vijesti', url: 'https://samovijesti.cenner.hr', badges: ['In active development', 'A Cenner project'], category: 'Our product · News reader',
+    desc: 'Croatian news without the ads. Most Croatian news sites are so swamped with ads and pop-ups that the stories are hard to read, so this puts the stories of 18 Croatian publishers in one calm column, with no ads and no tracking.',
     bg: '#ff4a1f', fg: '#18191b',
     palette: ['#18191b', '#ff4a1f', '#eff0f1', '#9c9ea3', '#222427'] },];
 
