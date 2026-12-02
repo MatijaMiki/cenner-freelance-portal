@@ -28,9 +28,7 @@ const PROJECTS: { title: string; url: string; internal?: string; internalLabel?:
     desc: 'A dashboard that puts traffic, ads, revenue, reviews, support and your code on one screen. You connect your own sources with your own keys. Our own product, built and run at Cenner.' },
   { title: 'reelstoclaude', url: 'https://cenner.hr/reelstoclaude', category: 'Our product · Developer tool',
     desc: 'A small Mac tool: send an Instagram reel about a Claude skill or a GitHub repo to a spare account, and your Mac works out what it shows, asks you in the DM and installs it when you reply yes.' },
-
-  { title: 'Samo vijesti', url: 'https://samovijesti.cenner.hr', category: 'Our product · News reader',
-    desc: 'Croatian news without the ads. Most Croatian news sites are so swamped with ads and pop-ups that the stories are hard to read, so this puts the stories of 14 Croatian publishers in one calm column, with no ads and no tracking.' },];
+];
 
 const STEPS = [
   { title: 'Discovery Call', desc: 'We talk through what you need, your timeline and your budget. No obligation.' },
