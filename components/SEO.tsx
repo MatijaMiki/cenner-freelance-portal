@@ -25,7 +25,7 @@ interface SEOProps {
 }
 
 const BASE_URL = 'https://cenner.hr';
-const DEFAULT_OG_IMAGE = `${BASE_URL}/og-image.png`;
+const DEFAULT_OG_IMAGE = `${BASE_URL}/og-cenner.png`;
 const SITE_NAME = 'Cenner';
 
 // Core keyword set injected on every page — kept short so per-page keywords stay focused

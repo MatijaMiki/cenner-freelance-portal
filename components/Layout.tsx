@@ -159,7 +159,9 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
 
       {/* Navbar */}
       <nav className={isHome
-        ? 'sticky top-0 z-50 bg-paper'
+        // its own GPU layer, painted once and only moved: on a hard scroll up the browser could show the bar's
+        // ground and the strip canvas (redrawn every frame on its own layer) with the mark and links missing
+        ? 'sticky top-0 z-50 bg-paper [will-change:transform] [backface-visibility:hidden]'
         : 'sticky top-0 z-50 bg-brand-black/80 backdrop-blur-xl border-b border-white/10'}>
         <NavShell glass={isHome}>
           <div className={isHome ? 'flex h-[4.5rem] items-center justify-between' : 'flex justify-between h-20 items-center'}>

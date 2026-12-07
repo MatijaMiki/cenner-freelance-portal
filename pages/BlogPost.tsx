@@ -226,7 +226,7 @@ const BlogPost: React.FC = () => {
                 '@type': 'Organization',
                 name: 'Cenner',
                 url: 'https://cenner.hr',
-                logo: { '@type': 'ImageObject', url: 'https://cenner.hr/favicon.svg' },
+                logo: { '@type': 'ImageObject', url: 'https://cenner.hr/logo-512.png' },
               },
               mainEntityOfPage: { '@type': 'WebPage', '@id': `https://cenner.hr${canonical}` },
             },
