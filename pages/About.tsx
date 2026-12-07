@@ -44,7 +44,7 @@ const About: React.FC = () => {
           name: COMPANY.brand,
           legalName: COMPANY.legalName,
           url: 'https://cenner.hr',
-          logo: 'https://cenner.hr/favicon.svg',
+          logo: 'https://cenner.hr/logo-512.png',
           email: COMPANY.email,
           telephone: COMPANY.phone,
           taxID: COMPANY.oib,

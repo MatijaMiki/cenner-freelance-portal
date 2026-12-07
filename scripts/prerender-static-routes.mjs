@@ -124,7 +124,7 @@ function blogPostJsonLd(post) {
         '@type': 'Organization',
         name: 'Cenner',
         url: BASE,
-        logo: { '@type': 'ImageObject', url: `${BASE}/favicon.svg` },
+        logo: { '@type': 'ImageObject', url: `${BASE}/logo-512.png` },
       },
       mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     },

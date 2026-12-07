@@ -16,7 +16,7 @@ import { ROOT_SCALE_CSS, pxToRem } from '../lib/viewportScale.mjs';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = join(__dirname, '..', 'public');
 const BASE = 'https://cenner.hr';
-const OG = `${BASE}/og-image.png`;
+const OG = `${BASE}/og-cenner.png`;
 // The site's mark (the halftone orb), inlined from the favicon so these pages always match it.
 const MARK = readFileSync(join(PUBLIC_DIR, 'favicon.svg'), 'utf8')
   .trim().replace('<svg ', '<svg width="36" height="36" aria-hidden="true" ');
