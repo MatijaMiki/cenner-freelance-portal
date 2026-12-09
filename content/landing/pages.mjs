@@ -408,12 +408,13 @@ export const cities = [
     loc: 'Zagrebu',   // u ...
     gen: 'Zagreba',   // iz ...
     acc: 'Zagreb',   // Što čini ...
-    title: 'Freelanceri Zagreb: Honorarni Posao u Zagrebu | Cenner',
+    title: 'Freelanceri Zagreb: freelance jobs i honorarni posao | Cenner',
     description:
-      'Pronađi provjerene freelancere u Zagrebu: web developere, dizajnere, marketinške stručnjake. Honorarni posao u Zagrebu, brzo i sigurno.',
-    h1: 'Freelanceri u Zagrebu',
+      'Freelance jobs u Zagrebu: otvori besplatan profil, objavi paket s cijenom i javljaj se na projekte klijenata. Tražiš freelancera? Ovdje su provjereni.',
+    h1: 'Freelanceri i freelance jobs u Zagrebu',
+    jobCta: 'Nađi freelance posao',
     intro:
-      'Zagreb je freelance metropola Hrvatske. Više od 60% svih registriranih freelancera na Cenneru radi iz glavnog grada. Bez obzira tražiš li web developera, grafičkog dizajnera ili marketinškog stručnjaka, na jednom mjestu pregledavaš ponudu vrhunskih zagrebačkih kreatora.',
+      'Tražiš freelance jobs u Zagrebu? Na Cenneru otvoriš besplatan profil, objaviš paket s cijenom i rokom i javljaš se na projekte klijenata, a novac za posao čeka na platformi dok ga ne isporučiš. Trebaš freelancera? Zagreb je freelance metropola Hrvatske: više od 60% registriranih freelancera na Cenneru radi iz glavnog grada, od web developera i grafičkih dizajnera do marketinških stručnjaka.',
     extra:
       'Zagreb je posebno jak u <strong>tech sektoru</strong> (web razvoj, mobile aplikacije, AI/ML), <strong>kreativnim industrijama</strong> (UX/UI, branding, motion design) i <strong>digitalnom marketingu</strong>. Mnogi naši zagrebački freelanceri rade za inozemne klijente, što jamči visoku razinu kvalitete i komunikacijskih vještina.',
     faq: [

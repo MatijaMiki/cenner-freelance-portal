@@ -241,7 +241,7 @@ function cityBody(city) {
 <p class="lead">${city.intro}</p>
 <p class="cta-row">
   <a href="/marketplace" class="cta">Pronađi freelancera u ${city.loc}</a>
-  <a href="/services" class="cta cta-secondary">Pregledaj usluge</a>
+  ${city.jobCta ? `<a href="/auth" class="cta cta-secondary">${city.jobCta}</a>` : '<a href="/services" class="cta cta-secondary">Pregledaj usluge</a>'}
 </p>
 <h2>Što čini ${city.acc} jakim freelance tržištem?</h2>
 <p>${city.extra}</p>
