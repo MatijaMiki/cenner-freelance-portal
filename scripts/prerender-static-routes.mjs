@@ -326,12 +326,6 @@ const ROUTES = [
     description:
       'Održavanje web stranica i WordPressa: ažuriranja, sigurnosne kopije, sigurnosne provjere i sitne izmjene, od 50 € mjesečno. Zatražite ponudu.',
   },
-  {
-    path: '/ai-asistent', // pages/AiAsistent.tsx
-    title: 'AI asistent za pozive i termine | Cenner',
-    description:
-      'AI asistent koji se javlja na telefon, upisuje termine u rokovnik i podsjeća kupce. Postavljamo ga za salone, ordinacije i servise. Mjesečna pretplata, postavljanje prema onome što već imate.',
-  },
   ...blogPostRoutes(),
 ];
 
