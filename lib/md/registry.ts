@@ -20,6 +20,7 @@ import * as privacy from './pages/privacy';
 import * as ranwhat from './pages/ranwhat';
 import * as services from './pages/services';
 import * as stenvakt from './pages/stenvakt';
+import * as aiAsistent from './pages/aiAsistent';
 import * as subscription from './pages/subscription';
 import * as terms from './pages/terms';
 
@@ -33,6 +34,7 @@ export const RENDERERS: Record<string, PageModule> = {
   payment,
   ranwhat,
   stenvakt,
+  'ai-asistent': aiAsistent,
   community,
   'landing-service': landing.service,
   'landing-city': landing.city,
