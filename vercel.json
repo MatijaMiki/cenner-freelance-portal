@@ -1,6 +1,8 @@
 {
   "trailingSlash": false,
   "redirects": [
+    { "source": "/ai-asistent", "destination": "https://asistent.cenner.hr/", "permanent": true },
+    { "source": "/en/ai-asistent", "destination": "https://asistent.cenner.hr/", "permanent": true },
     {
       "source": "/",
       "has": [
