@@ -127,6 +127,10 @@
       "destination": "/api/render?type=private"
     },
     {
+      "source": "/vodic/cijena-web-stranice",
+      "destination": "/api/render?type=private"
+    },
+    {
       "source": "/(messages|contracts|checkout|checkout-subscription)/:id",
       "destination": "/api/render?type=private"
     },
