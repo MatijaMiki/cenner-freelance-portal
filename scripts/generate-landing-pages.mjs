@@ -111,6 +111,7 @@ ${GOOGLE_TAG}
   .related li:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 0 var(--ink)}
   .related li a{display:block;padding:16px 18px;color:var(--ink);font-weight:700;text-decoration:none}
   .related li a:hover{color:var(--sky)}
+  .related.hub{margin-top:8px;padding-top:0;border-top:0}
   .related li small{display:block;margin-top:4px;font-weight:400;font-size:14px;color:var(--slate)}
   footer{background:var(--ink);color:#ffffffb3;padding:40px 24px;font-size:14px}
   .foot{max-width:1400px;margin:0 auto}
@@ -149,6 +150,7 @@ ${body}
       <a href="/">Naslovna</a>
       <a href="/marketplace">Marketplace</a>
       <a href="/services">Usluge</a>
+      <a href="/usluge">Sve usluge i vodiči</a>
       <a href="/blog">Blog</a>
       <a href="/about">O nama</a>
       <a href="/about#kontakt">Kontakt</a>
@@ -350,6 +352,76 @@ function cityJsonLd(city, url) {
   ];
 }
 
+// ---- /usluge: the hub ----
+// One plain page that links every /usluge and /freelanceri page and every blog guide. The home
+// page and the footer link here, so no landing page is more than two clicks from the home page
+// (GSC 2026-12-18: the pages added on 11-26/27 sat in "Discovered - currently not indexed"
+// because nothing outside their own cluster linked to them).
+const HUB_GROUPS = [
+  { h2: 'Web stranice, web shopovi i aplikacije', test: (s) => /^(izrada-|wordpress-|web-stranice-|web-developeri|programiranje)/.test(s) },
+  { h2: 'SEO i digitalni marketing', test: (s) => /^(seo-optimizacija$|seo-konzultant|digitalni-marketing)/.test(s) },
+  { h2: 'SEO optimizacija po regijama', test: (s) => /^seo-optimizacija-/.test(s) },
+  { h2: 'Dizajn', test: (s) => /^dizajn-/.test(s) },
+  { h2: 'Freelanceri i freelance platforma', test: () => true },
+];
+const HUB_TITLE = 'Sve usluge: web, SEO, dizajn i freelanceri | Cenner';
+const HUB_DESCRIPTION =
+  'Popis svih usluga na Cenneru: izrada web stranica i web shopova, SEO po regijama, dizajn loga, programiranje, freelanceri po gradovima i vodiči s cijenama.';
+
+function hubBody() {
+  const left = [...services];
+  const card = (href, title, text) => `<li><a href="${href}">${title}<small>${text}</small></a></li>`;
+  const groups = HUB_GROUPS.map((g) => {
+    const items = left.filter((s) => g.test(s.slug));
+    items.forEach((s) => left.splice(left.indexOf(s), 1));
+    return items.length
+      ? `<h2>${g.h2}</h2>\n<div class="related hub"><ul>${items.map((s) => card(`/usluge/${s.slug}`, s.h1, s.description)).join('\n')}</ul></div>`
+      : '';
+  }).join('\n');
+  const cityHTML = cities.map((c) => card(`/freelanceri/${c.slug}`, `Freelanceri ${c.name}`, c.description)).join('\n');
+  const guideHTML = sortedBlogPosts().map((p) => card(`/blog/${p.slug}`, p.title, p.excerpt)).join('\n');
+  return `<h1>Sve usluge</h1>
+<p class="lead">Sve što možeš naručiti preko Cennera na jednom mjestu: od izrade web stranice i web shopa do SEO-a, dizajna i programiranja. Svaka stranica objašnjava što usluga uključuje, koliko okvirno košta i što provjeriti prije narudžbe.</p>
+<p class="cta-row">
+  <a href="/marketplace" class="cta">Pronađi freelancera</a>
+  <a href="/services" class="cta cta-secondary">Usluge Cenner tima</a>
+</p>
+${groups}
+<h2>Freelanceri po gradovima</h2>
+<div class="related hub"><ul>${cityHTML}</ul></div>
+<h2>Vodiči s bloga</h2>
+<div class="related hub"><ul>${guideHTML}</ul></div>`;
+}
+
+function hubJsonLd(url) {
+  const items = [
+    ...services.map((s) => ({ name: s.h1, url: `${BASE}/usluge/${s.slug}` })),
+    ...cities.map((c) => ({ name: `Freelanceri ${c.name}`, url: `${BASE}/freelanceri/${c.slug}` })),
+    ...sortedBlogPosts().map((p) => ({ name: p.title, url: `${BASE}/blog/${p.slug}` })),
+  ];
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: 'Sve usluge na Cenneru',
+      description: HUB_DESCRIPTION,
+      url,
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: it.url })),
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Naslovna', item: BASE },
+        { '@type': 'ListItem', position: 2, name: 'Sve usluge', item: url },
+      ],
+    },
+  ];
+}
+
 async function writePage(path, html) {
   const full = join(PUBLIC_DIR, path);
   await mkdir(dirname(full), { recursive: true });
@@ -383,6 +455,20 @@ async function main() {
       jsonLd: cityJsonLd(city, url),
     });
     await writePage(`freelanceri/${city.slug}/index.html`, html);
+  }
+  {
+    const url = `${BASE}/usluge`;
+    const html = pageHTML({
+      url,
+      title: HUB_TITLE,
+      description: HUB_DESCRIPTION,
+      keyword: 'usluge, izrada web stranica, seo optimizacija, dizajn loga, freelanceri',
+      h1: 'Sve usluge',
+      body: hubBody(),
+      jsonLd: hubJsonLd(url),
+    });
+    // The .md twin link in the template has no page behind it here.
+    await writePage('usluge/index.html', html.replace(/<link rel="alternate" type="text\/markdown"[^>]*>\n/, ''));
   }
   console.log(`\nGenerated ${services.length} service pages and ${cities.length} city pages.`);
 }

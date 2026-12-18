@@ -3,7 +3,9 @@
  * "what we build"), the marquee, the paušalni-obrt wizard, the terminal FAQ and the closing CTA.
  * The scroll story, the fake OS chrome and the live freelancer avatars are left out.
  */
-import { blocks, faq, h2, link, list, steps, t, type PageModule } from '../format';
+import { blocks, faq, h2, link, list, mdLang, steps, t, type PageModule } from '../format';
+import { services } from '../../../content/landing/pages.mjs';
+import { sortedBlogPosts } from '../../../content/blog/posts.mjs';
 import { AI_SUMMARIES } from '../summaries.mjs';
 
 export const aiSummary: string = AI_SUMMARIES['/'];
@@ -36,6 +38,16 @@ export const render: PageModule['render'] = () => ({
     list(BUILD.map(t)),
     steps(PROCESS.map(t)),
     link(t('See all services'), '/services'),
+    // Croatian only: the /usluge pages and the blog are written in Croatian. These links are what
+    // ties every landing page and guide to the home page (see the hub, /usluge).
+    ...(mdLang() === 'HR'
+      ? [
+          h2('Usluge i vodiči'),
+          list(services.map((s: { slug: string; h1: string }) => link(s.h1, `/usluge/${s.slug}`))),
+          list(sortedBlogPosts().map((p: { slug: string; title: string }) => link(p.title, `/blog/${p.slug}`))),
+          link('Sve usluge i vodiči', '/usluge'),
+        ]
+      : []),
     h2(t("Your first invoice? We'll show you how.")),
     t('To invoice clients in Croatia you must be registered as a paušalni obrt or a similar legal entity. We put together a step-by-step guide so you know exactly what to do.'),
     steps(OBRT_STEPS.map(t)),

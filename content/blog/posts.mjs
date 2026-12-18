@@ -101,7 +101,7 @@ Tehnički nema razlike, razlika je u sadržaju i podacima koje stranica mora pri
 
 **Obrt** je najčešće jedna osoba ili mali tim koji radi lokalno. Kupac želi brzo vidjeti što radiš, gdje si, kad radiš i kako te dobiti. Najviše vrijede telefon, radno vrijeme, galerija radova i povezan Google Business profil, a na stranici trebaju biti naziv obrta i podaci o vlasniku.
 
-**D.o.o. ili j.d.o.o.** češće prodaje drugim firmama, pa kupac prije upita provjerava tko ste: reference, tim, certifikati, ponekad i stranica na engleskom. Trgovačko društvo uz to mora navesti propisane podatke o društvu (npr. registarski sud, MBS i temeljni kapital). Točan popis provjeri s knjigovođom.
+**D.o.o. ili j.d.o.o.** češće prodaje drugim firmama, pa kupac prije upita provjerava tko ste: reference, tim, certifikati, ponekad i stranica na engleskom. Trgovačko društvo uz to mora navesti propisane podatke o društvu (npr. registarski sud, MBS i temeljni kapital). Popis i primjer su u vodiču [web stranica za tvrtku: obvezni podaci](/blog/web-stranica-za-tvrtku-obvezni-podaci), a točan popis provjeri s knjigovođom.
 
 ## Kakva web stranica treba poduzetnicima, proizvođačima i poduzećima?
 
@@ -1039,6 +1039,245 @@ Ako si klijent, ista tablica ti pomaže da prepoznaš realnu ponudu. Na [Marketp
       {
         q: 'Treba li mi iskustvo za prvi freelance posao?',
         a: 'Ne treba ti dugogodišnje iskustvo, ali trebaju ti dva ili tri rada koja možeš pokazati. Ako ih nemaš, napravi projekt za sebe ili udrugu.',
+      },
+    ],
+  },
+  {
+    slug: 'web-stranica-za-tvrtku-obvezni-podaci',
+    title: 'Web stranica za tvrtku: obvezni podaci za d.o.o. i što kupci provjeravaju',
+    seoTitle: 'Web stranica za tvrtku (d.o.o.): obvezni podaci',
+    description:
+      'Što web stranica d.o.o.-a ili j.d.o.o.-a mora prikazati (MBS, sud, temeljni kapital, uprava), što poslovni kupci provjere prije upita i koliko izrada košta.',
+    excerpt:
+      'Podaci koje trgovačko društvo mora imati na web stranici, što poslovni kupac provjeri prije nego što pošalje upit i koliko košta izrada web stranice za tvrtku.',
+    keywords: [
+      'izrada web stranica za tvrtke',
+      'izrada web stranica za poduzeća',
+      'izrada web stranica za male tvrtke',
+      'izrada web stranice za firmu',
+      'web stranica za d.o.o.',
+      'obvezni podaci na web stranici',
+      'web razvoj za tvrtke',
+    ],
+    services: ['izrada-web-stranica', 'web-stranice-za-proizvodace'],
+    publishedAt: '2026-12-18',
+    author: 'Cenner',
+    content: `**Kratki odgovor:** web stranica trgovačkog društva (d.o.o., j.d.o.o.) uz ponudu i kontakt mora prikazati i podatke o društvu: tvrtku i sjedište, sud i broj upisa u sudski registar (MBS), iznos temeljnog kapitala, članove uprave te banku i račun. Većina stranica ih stavlja u podnožje ili na stranicu "Impressum". Izrada takve stranice u Hrvatskoj najčešće košta između 800 € i 2.500 €.
+
+Ostatak vodiča prolazi popis podataka, razliku prema obrtu, ono što poslovni kupci stvarno gledaju i cijene.
+
+## Koje podatke d.o.o. mora imati na web stranici?
+
+Zakon o trgovačkim društvima (članak 21.) propisuje podatke koje društvo navodi na poslovnom papiru i, ako je ima, na svojoj web stranici:
+
+- **tvrtka i sjedište** društva, onako kako su upisani u registar;
+- **sud kod kojeg je društvo upisano** i broj upisa (MBS);
+- **iznos temeljnog kapitala** i je li uplaćen u cijelosti;
+- **članovi uprave** (ime i prezime);
+- **banka kod koje društvo ima račun** i broj računa (IBAN).
+
+U praksi se uz to navodi i **OIB**, a obveznici PDV-a dodaju PDV identifikacijski broj (HR + OIB), jer ga poslovni kupci iz EU-a traže prije prve narudžbe.
+
+Ako preko stranice nešto nudiš ili prodaješ, Zakon o elektroničkoj trgovini traži još i da kupac lako nađe **adresu e-pošte ili drugi izravan kontakt**. Web trgovina uz to treba uvjete prodaje, cijene s PDV-om, troškove dostave i obavijest o pravu na jednostrani raskid ugovora.
+
+Ovo je pregled, a ne pravni savjet: točan popis za svoje društvo provjeri s knjigovođom ili odvjetnikom, pogotovo ako prodaješ potrošačima.
+
+## Gdje se ti podaci stavljaju?
+
+Najčešće u podnožje svake stranice ili na zasebnu stranicu "Impressum" ili "Podaci o društvu" na koju vodi poveznica iz podnožja. Bitno je da su napisani kao tekst, a ne kao slika: tako ih kupac može kopirati, a tražilice i AI asistenti pročitati.
+
+Primjer retka u podnožju: *Primjer d.o.o., Ulica 1, 10000 Zagreb · Trgovački sud u Zagrebu, MBS 080000000 · OIB 00000000000 · Temeljni kapital 2.500,00 €, uplaćen u cijelosti · Uprava: Ime Prezime · IBAN HR00 0000 0000 0000 0000 0 kod Primjer banke d.d.*
+
+## Po čemu se web stranica tvrtke razlikuje od stranice obrta?
+
+Tehnički se ne razlikuje, razlikuje se po podacima i po tome tko je čita. Obrt navodi naziv obrta, vlasnika, sjedište i OIB i najčešće prodaje lokalnim kupcima, kojima trebaju telefon, radno vrijeme i slike radova. Što sve treba stranici obrta opisali smo u vodiču [izrada web stranice za firmu i obrt](/blog/izrada-web-stranice-za-firmu-i-obrt).
+
+Tvrtka češće prodaje drugim tvrtkama. Takav kupac prije upita želi provjeriti s kim posluje, pa stranica mora odgovoriti na pitanja koja obrtu rijetko postavljaju.
+
+## Što poslovni kupac provjeri prije nego što pošalje upit?
+
+Poslovni kupac u nekoliko minuta traži pet stvari:
+
+1. **Tko ste.** Podaci o društvu, adresa, ljudi s imenom i prezimenom, godina osnivanja.
+2. **Što točno radite.** Usluge ili proizvodi opisani konkretno, s tehničkim podacima, a ne "cjelovita rješenja".
+3. **Za koga ste već radili.** Reference, studije slučaja ili barem djelatnosti klijenata.
+4. **Kako naručiti.** Obrazac za upit koji traži samo ono što vam treba za ponudu i jasna kontakt osoba.
+5. **Možete li isporučiti.** Kapaciteti, rokovi, certifikati i jezici na kojima radite.
+
+Proizvođačima i tvrtkama koje izvoze uz to treba katalog, specifikacije za preuzimanje i stranica na engleskom ili njemačkom. Više o tome: [web stranice za proizvođače i industriju](/usluge/web-stranice-za-proizvodace).
+
+## Koje stranice treba imati web stranica male tvrtke?
+
+Maloj tvrtki dovoljno je šest do osam stranica:
+
+- **Početna**: što radite, za koga i jedan jasan poziv na upit.
+- **Usluge ili proizvodi**: po jedna stranica za svaku važnu uslugu, jer se tako i traže na Googleu.
+- **O nama**: tim, povijest, podaci o društvu.
+- **Reference**: tri do pet primjera s opisom problema i rezultata.
+- **Kontakt**: obrazac, telefon, e-pošta, adresa i karta.
+- **Pravne stranice**: podaci o društvu, pravila privatnosti i obavijest o kolačićima.
+
+Blog ili vodiči imaju smisla tek ako ih netko stvarno piše. Prazna rubrika "Novosti" s jednom objavom od prije tri godine šteti više nego da je nema.
+
+## Koliko košta izrada web stranice za tvrtku?
+
+| Vrsta stranice | Okvirna cijena |
+|---|---|
+| Predstavljajuća stranica male tvrtke (do 8 stranica) | 800 € do 2.500 € |
+| Stranica s katalogom, više jezika ili obrascima po mjeri | 2.000 € do 5.000 € |
+| Web shop ili web aplikacija | 2.000 € do 10.000 € i više |
+| Cenner tim: jednostavna web stranica | od ${C('studio-web-stranice')} |
+| Cenner tim: web stranica ili web aplikacija s više stranica i obrascima | od ${C('studio-web-aplikacija')} |
+
+Na cijenu najviše utječu broj stranica, broj jezika, tko piše tekstove i treba li povezivanje s drugim sustavima (CRM, skladište, rezervacije). Uz izradu računaj domenu i hosting te, ako ga želiš, održavanje.
+
+## Što provjeriti u ponudi prije potpisa?
+
+- **Vlasništvo.** Domena i hosting glase na tvrtku, a ne na izvođača, i dobivaš sve pristupne podatke.
+- **Opseg.** Popis stranica, broj krugova izmjena i što se smatra dodatnim poslom.
+- **Sadržaj.** Tko piše tekstove i tko osigurava fotografije.
+- **Rok i plaćanje.** Faze s datumima i plaćanje po fazama.
+- **Nakon objave.** Tko radi nadogradnje i sigurnosne kopije i koliko to košta mjesečno.
+
+Deset pitanja koja vrijedi postaviti izvođaču složili smo u vodiču [kako odabrati web developera](/blog/kako-odabrati-web-developera).
+
+## Kako naručiti izradu preko Cennera?
+
+Na [Marketplaceu](/marketplace) pregledaš pakete freelancera s fiksnom cijenom ili objaviš projekt i usporediš ponude. Plaćaš pri narudžbi, a freelancer dobiva novac tek kad prihvatiš isporuku. Ako želiš da cijeli posao vodi jedan tim, pogledaj [usluge Cenner tima](/services) ili stranicu [izrada web stranica](/usluge/izrada-web-stranica).
+`,
+    faq: [
+      {
+        q: 'Mora li d.o.o. imati web stranicu?',
+        a: 'Ne mora. Ali ako je ima, na njoj mora navesti propisane podatke o društvu: tvrtku, sjedište, sud i broj upisa u registar, temeljni kapital, članove uprave te banku i račun.',
+      },
+      {
+        q: 'Vrijede li ista pravila za j.d.o.o.?',
+        a: 'Da. J.d.o.o. je trgovačko društvo, pa navodi iste podatke kao d.o.o., uključujući iznos temeljnog kapitala.',
+      },
+      {
+        q: 'Mora li obrt na web stranici imati iste podatke kao d.o.o.?',
+        a: 'Ne. Obrt nema temeljni kapital ni upravu. Navodi naziv obrta, ime vlasnika, sjedište i OIB, a ako nešto prodaje preko stranice i izravan kontakt.',
+      },
+      {
+        q: 'Je li dovoljno podatke o društvu staviti na stranicu Kontakt?',
+        a: 'Dovoljno je da su na stranici i da ih je lako naći. Najsigurnije je staviti ih u podnožje ili na stranicu Impressum na koju podnožje vodi sa svake stranice.',
+      },
+      {
+        q: 'Koliko traje izrada web stranice za tvrtku?',
+        a: 'Predstavljajuća stranica male tvrtke obično je gotova za tri do šest tjedana. Najčešće se čeka na tekstove i fotografije, pa ih vrijedi pripremiti prije početka.',
+      },
+    ],
+  },
+  {
+    slug: 'izrada-web-stranica-po-mjeri',
+    title: 'Izrada web stranica po mjeri ili gotov predložak: što se kad isplati',
+    seoTitle: 'Izrada web stranica po mjeri: kad se isplati?',
+    description:
+      'Izrada web stranice po mjeri isplati se kad predložak ne može ono što posao traži: rezervacije, kalkulator, povezivanje sa sustavima. Cijene i kako odlučiti.',
+    excerpt:
+      'Što znači web stranica po mjeri, kad je gotov predložak sasvim dovoljan, koliko koja opcija košta i šest pitanja koja odluku čine jednostavnom.',
+    keywords: [
+      'izrada web stranica po mjeri',
+      'izrada naprednih web stranica po mjeri',
+      'web stranica po mjeri',
+      'profesionalna izrada web stranica',
+      'profesionalna izrada web stranice',
+      'web dizajn po mjeri',
+      'napredne web stranice',
+    ],
+    services: ['izrada-web-stranica', 'programiranje', 'wordpress-izrada'],
+    publishedAt: '2026-12-18',
+    author: 'Cenner',
+    content: `**Kratki odgovor:** web stranica po mjeri isplati se kad stranica mora raditi nešto što gotov predložak ne zna (rezervacije, izračun cijene, povezivanje s tvojim sustavima) ili kad je izgled dio onoga što prodaješ. Za predstavljanje obrta ili male tvrtke dobro složen predložak obično je dovoljan i košta nekoliko puta manje.
+
+| Opcija | Okvirna cijena | Rok |
+|---|---|---|
+| Gotov predložak (WordPress tema) prilagođen tvom sadržaju | 300 € do 800 € | 1 do 3 tjedna |
+| Dizajn po mjeri na WordPressu ili sličnom sustavu | 1.500 € do 4.000 € | 4 do 8 tjedana |
+| Napredna web stranica po mjeri s vlastitim funkcijama | 3.000 € do 10.000 € i više | 2 do 4 mjeseca |
+| Cenner tim: WordPress stranica | od ${C('studio-wordpress')} | |
+| Cenner tim: web stranica s dizajnom po mjeri | od ${C('studio-web-dizajn')} | |
+
+## Što znači izrada web stranice po mjeri?
+
+"Po mjeri" se koristi za dvije različite stvari, i ponude se zato teško uspoređuju:
+
+- **Dizajn po mjeri.** Izgled se crta za tebe, od rasporeda do tipografije, umjesto da se uzme gotova tema. Ispod i dalje može biti WordPress.
+- **Razvoj po mjeri.** Programiraju se funkcije kojih u gotovim dodacima nema: konfigurator proizvoda, izračun cijene, korisnički portal, povezivanje sa skladištem ili računovodstvom.
+
+Kad tražiš ponudu, pitaj na koje se od toga dvoje odnosi. "Stranica po mjeri" za 600 € gotovo je uvijek predložak s tvojim bojama.
+
+## Kad je gotov predložak sasvim dovoljan?
+
+Predložak je dovoljan kad stranica služi tome da te ljudi nađu, vide što radiš i jave ti se. To vrijedi za većinu obrta, ordinacija, ureda i malih tvrtki:
+
+- imaš do desetak stranica sa standardnim sadržajem (usluge, o nama, reference, kontakt);
+- ne trebaš ništa osim obrasca za upit, karte i galerije;
+- važnije ti je da stranica bude gotova za dva tjedna nego da izgleda drukčije od svih.
+
+Dobar predložak s pravim fotografijama i jasnim tekstom izgleda bolje od loše izvedenog dizajna po mjeri. Što takvoj stranici treba, opisali smo u vodiču [izrada web stranice za firmu i obrt](/blog/izrada-web-stranice-za-firmu-i-obrt).
+
+## Kad se isplati izrada napredne web stranice po mjeri?
+
+Isplati se kad barem jedno od ovoga vrijedi:
+
+- **Stranica obavlja posao umjesto tebe.** Rezervacije termina s plaćanjem, izračun cijene prema unosu kupca, ponuda koja se sama sastavi, praćenje narudžbe.
+- **Mora razgovarati s drugim sustavima.** Skladište, računovodstvo, fiskalizacija, CRM ili sustav za rezervacije koji već koristiš.
+- **Sadržaja je puno i ima strukturu.** Katalog s tisućama artikala, nekretnine s filtrima, više jezika i tržišta.
+- **Izgled je dio proizvoda.** Dizajnerski studio, arhitekt, hotel ili brend kojem predložak "kao kod svih" ruši dojam.
+- **Brzina i sigurnost su kritične.** Stranice s velikim prometom ili osjetljivim podacima, gdje hrpa dodataka postaje rizik.
+
+Ako nijedno ne vrijedi, razvoj po mjeri najčešće je skup način da dobiješ ono što predložak već ima.
+
+## Koliko košta web stranica po mjeri i od čega se cijena sastoji?
+
+Cijenu ne određuje broj stranica nego broj stvari koje treba osmisliti i isprogramirati:
+
+- **Dizajn**: koliko se jedinstvenih rasporeda crta (početna, usluga, katalog, članak) i za koliko veličina ekrana.
+- **Funkcije**: svaka funkcija koje nema u gotovim dodacima računa se u danima rada.
+- **Povezivanja**: svaki vanjski sustav znači dogovor s trećom stranom, testiranje i održavanje.
+- **Sadržaj i jezici**: unos kataloga, prijevodi, selidba sa stare stranice.
+- **Održavanje**: kod po mjeri netko mora i održavati. Pitaj koliko to košta mjesečno prije nego što potpišeš.
+
+Za usporedbu, na Cenneru održavanje web stranice počinje od ${C('studio-odrzavanje')}.
+
+## Šest pitanja koja odluku čine jednostavnom
+
+1. Što stranica mora moći, a predložak s dodacima ne može? Ako ne znaš nabrojati, ne trebaš razvoj po mjeri.
+2. Koliko bi te ručni posao koštao godišnje ako tu funkciju ne napraviš?
+3. Hoće li se ponuda ili način rada promijeniti u sljedećih godinu dana?
+4. Tko će unositi sadržaj i može li to raditi bez developera?
+5. Čiji je kod i može li stranicu preuzeti netko drugi ako se raziđeš s izvođačem?
+6. Postoji li jeftiniji prvi korak: predložak sada, a funkcija po mjeri kad se pokaže da je trebaš?
+
+## Može li se krenuti s predloškom pa kasnije prijeći na izradu po mjeri?
+
+Može, i često je to najrazumniji put. Stranica na predlošku pokaže što kupci stvarno traže i koje ih stranice dovode do upita, pa kasnije plaćaš razvoj samo za ono što se pokazalo potrebnim. Uvjet je da od početka imaš svoju domenu, svoj hosting i pristup svemu, tako da selidba ne ovisi o prvom izvođaču.
+
+## Kako naručiti izradu po mjeri?
+
+Napiši kratak opis: što stranica mora moći, tri primjera stranica koje ti se sviđaju i okvirni budžet. S tim na [Marketplaceu](/marketplace) objaviš projekt i usporediš ponude freelancera ili zatražiš ponudu od [Cenner tima](/services). Developere koji rade funkcije po mjeri naći ćeš i na stranici [usluge programiranja](/usluge/programiranje), a prije odluke pročitaj [kako odabrati web developera](/blog/kako-odabrati-web-developera).
+`,
+    faq: [
+      {
+        q: 'Je li WordPress stranica "po mjeri"?',
+        a: 'Može biti. WordPress s kupljenom temom je predložak, a WordPress s temom nacrtanom i isprogramiranom za tebe je dizajn po mjeri. Pitaj izvođača koje od toga nudi.',
+      },
+      {
+        q: 'Koliko košta izrada web stranice po mjeri?',
+        a: 'Dizajn po mjeri najčešće košta između 1.500 € i 4.000 €, a napredna stranica s vlastitim funkcijama od 3.000 € do 10.000 € i više, ovisno o funkcijama i povezivanjima.',
+      },
+      {
+        q: 'Koliko traje izrada web stranice po mjeri?',
+        a: 'Dizajn po mjeri obično traje četiri do osam tjedana, a napredna stranica s vlastitim funkcijama dva do četiri mjeseca. Predložak se može složiti za jedan do tri tjedna.',
+      },
+      {
+        q: 'Je li stranica po mjeri bolja za SEO?',
+        a: 'Ne sama po sebi. Za SEO su važni brzina, struktura i sadržaj, a to se može postići i s predloškom. Stranica po mjeri pomaže kad predložak s puno dodataka postane spor.',
+      },
+      {
+        q: 'Tko je vlasnik koda web stranice po mjeri?',
+        a: 'Ovisi o ugovoru, pa to dogovori pisano prije početka: da po plaćanju dobivaš izvorni kod, pristupe i pravo da stranicu dalje razvija netko drugi.',
       },
     ],
   },
