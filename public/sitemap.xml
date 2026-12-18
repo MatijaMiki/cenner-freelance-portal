@@ -461,4 +461,12 @@
     <xhtml:link rel="alternate" hreflang="hr-HR" href="https://cenner.hr/blog/izrada-web-stranica-po-mjeri" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cenner.hr/blog/izrada-web-stranica-po-mjeri" />
   </url>
+  <url>
+    <loc>https://cenner.hr/blog/fina-certifikat-za-fiskalizaciju-nase-iskustvo</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="hr-HR" href="https://cenner.hr/blog/fina-certifikat-za-fiskalizaciju-nase-iskustvo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cenner.hr/blog/fina-certifikat-za-fiskalizaciju-nase-iskustvo" />
+  </url>
 </urlset>
