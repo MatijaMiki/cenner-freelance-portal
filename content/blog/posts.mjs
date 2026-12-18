@@ -1281,6 +1281,132 @@ Napiši kratak opis: što stranica mora moći, tri primjera stranica koje ti se 
       },
     ],
   },
+  {
+    slug: 'fina-certifikat-za-fiskalizaciju-nase-iskustvo',
+    title: 'Fina certifikat za fiskalizaciju: sedam tjedana, jedan potpis i što bismo napravili drugačije',
+    seoTitle: 'Fina certifikat za fiskalizaciju: naše iskustvo',
+    description:
+      'Kako je paušalni obrt koji prodaje online došao do Fina certifikata za fiskalizaciju: što nas je usporilo, koliko je koštalo i kojim redom to napraviti brže.',
+    excerpt:
+      'Softver za fiskalizaciju bio je gotov u jednom danu. Papiri su trajali sedam tjedana. Evo gdje smo zapeli s Finom i Poreznom i kojim redom bismo to danas napravili.',
+    keywords: [
+      'fina certifikat za fiskalizaciju',
+      'aplikacijski certifikat fina',
+      'fiskalizacija paušalni obrt',
+      'fiskalizacija online prodaja',
+      'prijava poslovnog prostora eporezna',
+      'fiskalizacija 2.0 obrt',
+    ],
+    services: ['freelance-platforma-pausalni-obrt', 'programiranje'],
+    publishedAt: '2026-12-18',
+    author: 'Cenner',
+    content: `**Kratki odgovor:** aplikacijski certifikat za fiskalizaciju kod Fine može se dobiti za nekoliko dana, ali samo ako zahtjev i ugovor predaš potpisane kako Fina traži. Nama je od prve odluke do rada na pravom sustavu Porezne prošlo sedam tjedana. Softver je bio gotov prvi dan. Ostalo su bili papiri, čekanje odgovora i jedan potpis koji je nedostajao.
+
+Ovo je naše iskustvo iz jeseni 2026, a ne porezni savjet. Pravila se mijenjaju, pa svoj slučaj provjeri s knjigovođom ili Poreznom upravom.
+
+## Što smo zapravo htjeli napraviti?
+
+Cenner vodi paušalni obrt izvan sustava PDV-a. Uz platformu radimo i vlastite proizvode koji se prodaju online, karticom. Od 1. siječnja 2026. fiskaliziraju se i računi građanima koji nisu plaćeni gotovinom, pa tako i kartična plaćanja na webu i uplate na račun. Za prodaju u kojoj je obrt prodavatelj to znači: svaki račun mora dobiti JIR od Porezne.
+
+Htjeli smo jedno rješenje za sve naše proizvode, a ne pretplatu na tuđi program za svaki posebno. Zato smo napravili vlastiti mali servis koji prima podatke o prodaji, potpisuje račun, šalje ga Poreznoj i kupcu daje stranicu s računom i QR kodom.
+
+Taj dio bio je gotov u jednom danu. Onda je došao dio koji se ne može isprogramirati.
+
+## Što sve treba prije prvog fiskaliziranog računa?
+
+Poreznoj smo poslali pitanja krajem listopada. Odgovor je stigao 10. prosinca, a popis je bio jasan:
+
+1. **Aplikacijski certifikat za fiskalizaciju**, od Fine ili Certilije.
+2. **Potpisan interni akt**: kako se računi numeriraju, koji su poslovni prostori i naplatni uređaji i koliki je blagajnički maksimum.
+3. **Poslovni prostor prijavljen u ePoreznoj**, s oznakom koju si sam odabrao.
+4. **Obavijest o obvezi izdavanja računa** istaknuta tamo gdje prodaješ.
+5. **Točna napomena o PDV-u na računu.** Za obrt izvan PDV-a to je oslobođenje prema članku 90. stavku 1. Zakona o PDV-u. Mi smo u nacrtu imali stavak 2, i to bismo izdavali da nismo pitali.
+
+Ništa od toga nije teško. Problem je što jedno čeka drugo, a mi smo krenuli od kraja.
+
+## Gdje smo izgubili vrijeme?
+
+### Čekali smo odgovor prije nego što smo išta pokrenuli
+
+Mjesec dana nismo imali odgovor Porezne, pa smo certifikat stavili na čekanje. To je bila pogreška: certifikat treba u svakom slučaju, a odgovor ga nije mijenjao. Mogli smo ga imati u studenom.
+
+### Uplatili smo naknadu i mislili da je to to
+
+Uplata naknade nije zahtjev. Fina traži ispunjen zahtjev za certifikat i ugovor, uz dokaz o uplati i presliku osobne iskaznice. U zahtjevu se lako previdi nekoliko polja: vrsta i broj osobnog dokumenta, broj mobitela na koji stiže aktivacijski kod i lozinka za opoziv certifikata, koju smišljaš sam i trebaš je sačuvati.
+
+Nama je naknada u prosincu 2026. bila 49,78 €, a registracija u Fininom sustavu naplaćuje se posebno, naknadno. Aktualne iznose provjeri u Fininom cjeniku.
+
+### Predali smo dokumente online, bez potpisa
+
+Zahtjev smo predali preko Finina online sustava u subotu navečer. U ponedjeljak je vraćen sa statusom "Nepotpun ili greška". Razlog: dokumenti nisu bili potpisani.
+
+Online predaja traži **kvalificirani elektronički potpis** na oba dokumenta. To znači potpis certifikatom s osobne iskaznice (eOI), Certilije ili Fine. Prijava u e-Građane preko banke nije potpis i ne može ga zamijeniti. Mi taj potpis nismo imali.
+
+Druga je mogućnost poslovnica: zahtjev u jednom primjerku, ugovor u dva, osobna iskaznica s preslikom obje strane i dokaz o uplati, sve potpisano rukom. To smo na kraju i napravili. Certifikat je bio izdan nekoliko dana kasnije: poveznica za preuzimanje stigla je e-poštom, a kod za preuzimanje SMS-om.
+
+### Prijava poslovnog prostora nije se htjela otvoriti
+
+U ePoreznoj se obrazac za prijavu poslovnog prostora u dva preglednika samo osvježavao i vraćao na početak. U trećem se otvorio odmah. Najvjerojatniji je uzrok blokiran novi prozor, ali to nismo dokazali. Ako ti se dogodi isto, prvo probaj drugi preglednik, a za tehničke probleme postoji adresa fiskalizacija.help@apis-it.hr.
+
+Dvije stvari u samom obrascu vrijedi znati unaprijed. Datum otvaranja prostora ne može biti u prošlosti, a u budućnosti najviše 45 dana. Oznaku prostora odabireš sam, kratka je i pojavljuje se u broju svakog računa, pa je odaberi tako da ti za godinu dana još ima smisla.
+
+### Produkcijski certifikat ne radi na testnom sustavu
+
+Porezna ima testnu okolinu, ali ona prihvaća samo demo certifikate. Mi smo demo certifikat preskočili da uštedimo vrijeme, pa pravi potpis nismo mogli isprobati prije prelaska na produkciju. Tko piše vlastiti softver, neka zatraži i demo certifikat. Tko koristi gotov program, to ga se ne tiče.
+
+Još jedna tehnička sitnica za programere: poslužitelj Porezne koristi Finin certifikat koji javne platforme ne poznaju, pa veza s nekih hosting usluga neće proći dok Finin korijenski certifikat ne dodaš sam.
+
+## Što smo radili dok certifikata nije bilo?
+
+Prodaju nismo zaustavili, ali je obrt prestao biti prodavatelj pretplata. Naplatu smo prebacili na model u kojem pružatelj plaćanja prodaje kao trgovac (engleski: merchant of record). On kupcu izdaje račun i obračunava porez, a nama isplaćuje ostatak.
+
+To ima cijenu: veću proviziju i stranicu za plaćanje koja izgleda kao njihova, a ne naša. Ali je čisto. Lošija bi mogućnost bila prodavati kao obrt i izdavati račune bez JIR-a "dok se ne riješi".
+
+Tražili smo i uslugu koja bi fiskalizirala umjesto nas, bez našeg certifikata. Nismo je našli: svaki program koji smo pogledali treba certifikat prodavatelja.
+
+## Kojim bismo redom to napravili danas?
+
+1. **Odmah zatraži certifikat.** Ne čekaj odgovore na ostala pitanja. Ako nemaš kvalificirani elektronički potpis, idi ravno u poslovnicu s ispisanim i potpisanim papirima.
+2. **Isti dan pošalji pitanja Poreznoj**, pisano, da imaš odgovor na koji se možeš pozvati. Pitaj konkretno: napomena o PDV-u, što se fiskalizira, što ne.
+3. **Dok čekaš, napiši interni akt.** Numeriranje, oznake prostora i uređaja, blagajnički maksimum. Potpiši ga prije prvog računa.
+4. **Prijavi poslovni prostor** kad znaš datum od kojeg stvarno izdaješ račune.
+5. **Stavi obavijest o obvezi izdavanja računa** na stranicu na kojoj prodaješ.
+6. **Tek tada prebaci prodaju na obrt** i izdaj prvi račun na mali iznos, da vidiš da je JIR stigao.
+7. **Imaj plan za dan kad sustav ne radi.** Naš je plan tada pauzirati naplatu, umjesto da izdajemo račune koje ne možemo fiskalizirati.
+
+Tim redom cijeli posao stane u dva do tri tjedna, a većina toga je čekanje.
+
+## Gdje smo sada?
+
+Certifikat je učitan, interni akt potpisan, a prvi poslovni prostor prijavljen. Servis je od 17. prosinca 2026. spojen na pravi sustav Porezne. Web stranice prelaze na njega tek kad prijavimo i prostor za online prodaju; do tada pretplate i dalje prodaje pružatelj plaćanja.
+
+Jedna stvar za sljedeću godinu: prema objavama Porezne, obrti izvan PDV-a od 1. siječnja 2027. moraju i tvrtkama izdavati eRačune. Za to postoji besplatna Poreznina aplikacija MIKROeRAČUN, za koju certifikat ne treba. Provjeri to prije Nove godine, a ne poslije.
+
+Ako prodaješ usluge preko weba i treba ti naplata, računi ili vlastita aplikacija složena tako da ovo radi od prvog dana, pogledaj [programiranje i izradu web aplikacija](/usluge/programiranje) ili [usluge Cenner tima](/services). Ako tek otvaraš obrt, kreni od vodiča [freelance platforma za paušalni obrt](/usluge/freelance-platforma-pausalni-obrt).
+`,
+    faq: [
+      {
+        q: 'Koliko košta Fina certifikat za fiskalizaciju?',
+        a: 'Nama je u prosincu 2026. naknada za aplikacijski certifikat bila 49,78 €, uz registraciju u Fininom sustavu koja se naplaćuje posebno. Iznosi se mijenjaju, pa provjeri aktualni cjenik na Fininim stranicama. Certifikat koji smo dobili vrijedi pet godina.',
+      },
+      {
+        q: 'Koliko se čeka Fina certifikat?',
+        a: 'Kad su zahtjev i ugovor ispravno potpisani i predani, nama je certifikat bio izdan za nekoliko dana. Vrijeme se gubi prije toga: na nepotpunom zahtjevu, potpisu koji nedostaje ili čekanju na vlastitu odluku.',
+      },
+      {
+        q: 'Mogu li zahtjev za Fina certifikat predati online?',
+        a: 'Možeš, ali oba dokumenta moraju imati kvalificirani elektronički potpis, na primjer certifikatom s osobne iskaznice ili Certilije. Prijava preko banke nije potpis. Bez njega je brže otići u poslovnicu s potpisanim papirima.',
+      },
+      {
+        q: 'Mora li paušalni obrt fiskalizirati online prodaju?',
+        a: 'Od 1. siječnja 2026. fiskaliziraju se i računi građanima plaćeni karticom ili uplatom na račun, a ne samo gotovina. Iznimke postoje, pa svoj slučaj provjeri s knjigovođom ili Poreznom upravom.',
+      },
+      {
+        q: 'Može li netko drugi fiskalizirati račune umjesto mene, bez mog certifikata?',
+        a: 'Mi takvu uslugu nismo našli: programi za izdavanje računa trebaju certifikat prodavatelja. Druga je stvar prodaja preko pružatelja plaćanja koji sam nastupa kao trgovac. Tada račun kupcu izdaje on, a ne ti.',
+      },
+    ],
+  },
 ];
 
 // Posts with a `faq` get it appended to their text as a "Česta pitanja" section, so every
