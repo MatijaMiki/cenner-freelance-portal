@@ -1407,6 +1407,128 @@ Ako prodaješ usluge preko weba i treba ti naplata, računi ili vlastita aplikac
       },
     ],
   },
+  {
+    slug: 'lazna-stranica-hrvatske-autoceste-cestarina',
+    title: 'Neplaćena cestarina 0,80 €: kako radi lažna stranica Hrvatskih autocesta',
+    seoTitle: 'Neplaćena cestarina 0,80 €: lažna stranica HAC-a',
+    description:
+      'Stigla ti je poruka o neplaćenoj cestarini? Pregledali smo lažnu stranicu Hrvatskih autocesta: što traži, kako je prepoznati i što napraviti ako si upisao karticu.',
+    excerpt:
+      'Upisali smo izmišljenu registraciju i svejedno dobili dug od 0,80 €. Evo kako prijevara radi, po čemu se prepoznaje i što napraviti ako si već upisao karticu.',
+    keywords: [
+      'neplaćena cestarina poruka',
+      'nepodmirena cestarina sms',
+      'hrvatske autoceste lažna poruka',
+      'hac prijevara sms',
+      'lažna stranica hrvatske autoceste',
+      'phishing cestarina',
+      'upisao sam karticu na lažnoj stranici',
+    ],
+    services: [],
+    publishedAt: '2026-12-23',
+    author: 'Cenner',
+    content: `**Kratki odgovor:** stranica **hrvatske-autoceste[.]com** je lažna i služi za krađu podataka s bankovnih kartica. Prava stranica Hrvatskih autocesta je [hac.hr](https://www.hac.hr/hr). Ako si na lažnoj upisao podatke s kartice, odmah nazovi banku i blokiraj karticu, pa tek onda čitaj dalje.
+
+Poznanik je 23. prosinca 2026. dobio SMS o nepodmirenoj cestarini, s poveznicom na tu stranicu. Pregledali smo je isti dan i prošli kroz nju s izmišljenim podacima, do obrasca za karticu. U njega nismo upisali ništa.
+
+Hrvatske autoceste s ovim nemaju veze. Netko koristi njihovo ime.
+
+## Što piše u lažnoj poruci?
+
+Poruka tvrdi da za tvoje vozilo postoji nepodmirena cestarina i šalje te na "službeni kanal", koji to nije:
+
+> Utvrđeno je postojanje nepodmirene cestarine vezane uz vaše vozilo. Provjerite status i podmirite eventualni dug putem službenih kanala. Pogledajte ovdje: hrvatske-autoceste[.]com
+
+![Snimka SMS-a o nepodmirenoj cestarini s poveznicom na lažnu stranicu, označena natpisom LAŽNA PORUKA](/blog/lazna-hac-poruka.webp)
+
+Napisana je pristojno i bez pravopisnih grešaka, pa savjet "traži loš hrvatski" ovdje ne pomaže. Više govori ono čega nema: registracije, iznosa, datuma i mjesta prolaska. Takva poruka može otići bilo kome, i onome tko nema auto.
+
+## Kako izgleda lažna stranica?
+
+Stranica te vodi kroz tri koraka, a stvarne podatke o cestarini nema ni u jednom.
+
+![Tri zaslona lažne stranice, označena natpisom LAŽNA STRANICA: prijava e-mailom i registracijom, dug od 0,80 € i obrazac za podatke s kartice](/blog/lazna-hac-stranica.webp)
+
+1. **Lažna prijava.** Stranica traži e-mail i registraciju vozila. Lozinku ne traži, iako ispod piše "Zaboravljena lozinka?".
+2. **Izmišljeni dug.** Upisali smo registraciju koja ne postoji i svejedno dobili "neplaćenu cestarinu" od 0,80 € s brojem računa.
+3. **Obrazac za karticu.** Gumb za plaćanje vodi na obrazac koji traži broj kartice, ime, datum isteka i CVV. Internet bankarstvo je prikazano, ali se ne može odabrati.
+
+## Zašto samo 0,80 €?
+
+Zato što zbog osamdeset centi malo tko provjerava. To je naša pretpostavka, ali iznos ionako nije bitan: tko upiše broj kartice, datum isteka i CVV, prevarantima je dao podatke kojima mogu pokušati naplatiti puno više.
+
+## Po čemu se vidi da je stranica lažna?
+
+Izgled ti neće pomoći, jer se boje, logotip i lokot u pregledniku lako kopiraju ili dobiju besplatno. Ovo su stvari koje su nju odale:
+
+- **Adresa.** Hrvatske autoceste su na hac.hr. Domena s punim imenom tvrtke, crticom i nastavkom .com zvuči uvjerljivo, ali registrirati je može bilo tko.
+- **Starost domene.** Registrirana je 14. prosinca 2026., devet dana prije našeg pregleda. Domena hac.hr registrirana je 2011.
+- **Mrtve poveznice.** Izbornik, "Registrirajte se", "Pomoć" i "Privatnost" ne vode nikamo. Radi samo put do kartice.
+- **Prihvaća bilo što.** Prava usluga ne bi pronašla dug za registraciju koja ne postoji.
+- **Sitna slova.** U podnožju stranice s dugom i obrasca za karticu piše "Demonstracijski prikaz".
+- **Poslužitelj.** Stranica je smještena kod pružatelja u Moldaviji.
+
+U kodu smo našli još nešto: čim se stranica otvori, IP adresa posjetitelja i naziv njegova internetskog pružatelja šalju se u Telegram razgovor. Zato takve stranice nemoj otvarati ni iz znatiželje.
+
+## Kako sam provjeriti sumnjivu poruku?
+
+Ne otvaraj poveznicu iz poruke, nego do usluge dođi sam. To vrijedi za cestarinu, paket, banku i poreznu.
+
+1. **Upiši adresu ručno** ili otvori službenu aplikaciju i ondje provjeri duguješ li što.
+2. **Pročitaj domenu zdesna.** Bitno je što stoji neposredno prije zadnjeg nastavka: u *hac.nesto-drugo.com* vlasnik je *nesto-drugo.com*, a ne HAC.
+3. **Provjeri starost domene.** Upiši je u bilo koji WHOIS servis i pogledaj datum registracije. Stara domena nije dokaz poštenja, ali domena od prije tjedan dana koja traži karticu gotovo je sigurno prijevara.
+4. **Nazovi.** Broj uzmi sa službene stranice, ne iz poruke.
+
+## Što napraviti ako si već kliknuo?
+
+Ovisi o tome dokle si došao.
+
+**Samo si otvorio stranicu.** Prevaranti su vidjeli tvoju IP adresu. Rizik je malen: zatvori stranicu i blokiraj pošiljatelja.
+
+**Upisao si e-mail i registraciju.** Očekuj nove poruke, možda i uvjerljivije, jer sad znaju kojim se autom voziš.
+
+**Upisao si podatke s kartice.** Ovim redom:
+
+1. Nazovi banku na broj s poleđine kartice i blokiraj karticu.
+2. Ne odobravaj zahtjeve u bankarskoj aplikaciji koje nisi sam pokrenuo i nikome ne govori kodove iz SMS-a.
+3. Pregledaj promet i ospori naplate koje nisu tvoje.
+4. Prijavi slučaj policiji.
+
+Prije brisanja poruke napravi snimku zaslona na kojoj se vide pošiljatelj i poveznica. Trebat će ti za prijavu.
+
+## Gdje prijaviti lažnu stranicu?
+
+- **Nacionalni CERT**: incident@cert.hr, uz adresu stranice i snimku poruke. Upute su na [gov.hr](https://www.gov.hr/hr/racunalno-sigurnosni-incidenti/2567).
+- **Policija**: policija@mup.hr ili najbliža postaja, pogotovo ako je nastala šteta.
+- **Google**: [obrazac za prijavu phishinga](https://safebrowsing.google.com/safebrowsing/report_phish/), kako bi preglednici počeli upozoravati posjetitelje.
+
+Ovu smo stranicu 23. prosinca prijavili CERT-u i registraru preko kojeg je domena kupljena. Dok je ne ugase, može i dalje raditi, a slična se može pojaviti na drugoj adresi.
+
+## Ako imaš firmu: može li netko ovako kopirati tebe?
+
+Može. Ne možeš spriječiti da netko registrira sličnu domenu, ali kupcima možeš olakšati provjeru: koristi jednu domenu svugdje, istu i za e-mail, i na stranici jasno navedi podatke o tvrtki. Što točno treba pisati, popisali smo u vodiču [web stranica za tvrtku: obvezni podaci](/blog/web-stranica-za-tvrtku-obvezni-podaci).
+
+Ovaj članak pošalji nekome tko bi osamdeset centi platio bez razmišljanja.
+`,
+    faq: [
+      {
+        q: 'Je li hrvatske-autoceste[.]com službena stranica?',
+        a: 'Nije. Službena stranica Hrvatskih autocesta je hac.hr. Domena hrvatske-autoceste[.]com registrirana je 14. prosinca 2026. i na njoj je stranica koja krade podatke s kartica.',
+      },
+      {
+        q: 'Dobio sam poruku o neplaćenoj cestarini. Je li stvarna?',
+        a: 'Ako vodi na hrvatske-autoceste[.]com, lažna je. Za druge poruke to ne možeš znati iz samog teksta, zato ne otvaraj poveznicu. Upiši hac.hr ručno i provjeri tamo ili nazovi broj sa službene stranice.',
+      },
+      {
+        q: 'Upisao sam karticu na lažnoj stranici. Što sad?',
+        a: 'Odmah nazovi banku i blokiraj karticu, i ako još nema sumnjivih naplata. Ne odobravaj zahtjeve u aplikaciji i ne govori kodove iz SMS-a. Zatim prijavi slučaj policiji.',
+      },
+      {
+        q: 'Znači li lokot u pregledniku da je stranica sigurna?',
+        a: 'Ne. Lokot znači samo da je veza šifrirana. I ova je lažna stranica imala valjan certifikat, koji se može dobiti besplatno.',
+      },
+    ],
+  },
 ];
 
 // Posts with a `faq` get it appended to their text as a "Česta pitanja" section, so every
