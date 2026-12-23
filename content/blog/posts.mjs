@@ -1504,6 +1504,10 @@ Prije brisanja poruke napravi snimku zaslona na kojoj se vide pošiljatelj i pov
 
 Ovu smo stranicu 23. prosinca prijavili CERT-u i registraru preko kojeg je domena kupljena. Dok je ne ugase, može i dalje raditi, a slična se može pojaviti na drugoj adresi.
 
+**Ako si dobio istu poruku, savjetujemo da je prijaviš i ti**, čak i ako nisi ništa upisao.
+
+**Cenner te nikad neće tražiti podatke s kartice, lozinku ili kod iz SMS-a porukom, e-poštom ili telefonom.** Karticu upisuješ samo kad sam pokreneš plaćanje na cenner.hr, a naplatu obrađuje Stripe. Ako dobiješ poruku u naše ime koja traži nešto drugo, nije od nas.
+
 ## Ako imaš firmu: može li netko ovako kopirati tebe?
 
 Može. Ne možeš spriječiti da netko registrira sličnu domenu, ali kupcima možeš olakšati provjeru: koristi jednu domenu svugdje, istu i za e-mail, i na stranici jasno navedi podatke o tvrtki. Što točno treba pisati, popisali smo u vodiču [web stranica za tvrtku: obvezni podaci](/blog/web-stranica-za-tvrtku-obvezni-podaci).
