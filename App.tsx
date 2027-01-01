@@ -54,6 +54,7 @@ const Unsubscribe = lazy(() => import('./pages/Unsubscribe'));
 const Onboarding = lazy(() => import('./pages/Onboarding'));
 const OrderSuccess = lazy(() => import('./pages/OrderSuccess'));
 const Referral = lazy(() => import('./pages/Referral'));
+const Points = lazy(() => import('./pages/Points'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
 const App: React.FC = () => {
@@ -126,6 +127,7 @@ const App: React.FC = () => {
                   <Route path="/onboarding" element={<Onboarding />} />
                   <Route path="/order-success" element={<OrderSuccess />} />
                   <Route path="/referral" element={<Referral />} />
+                  <Route path="/points" element={<Points />} />
                   {/* Pages folded into others: the old URLs land on their new home (vercel.json
                       redirects the same paths on a full page load) */}
                   <Route path="/match" element={<RedirectTo to="/marketplace#ai-matching" />} />

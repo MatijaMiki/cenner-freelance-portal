@@ -83,6 +83,24 @@ export interface FreelancerMatch {
   };
 }
 
+// ── Points ("bodovi") ────────────────────────────────────────────────────────
+export interface PointsWay { kind: string; points: number; perDay: number; doneToday: number | null }
+export interface PointsSummary {
+  balance: number;
+  streak: number;
+  streakDays: number;
+  streakBonus: number;
+  ways: PointsWay[];
+  rewards: {
+    boost: { cost: number; boostDays: number };
+    pro: { cost: number; months: number; available: boolean; extend: boolean; reason: string | null };
+  };
+  tier: string;
+  proUntil: string | null;
+  history: { id: string; kind: string; points: number; createdAt: string }[];
+  listings: { id: string; title: string; boostedUntil: string | null }[];
+}
+
 export const API = {
   // ── Auth ──────────────────────────────────────────────────────────────
   register: (data: { email: string; password: string; name: string; mobile?: string; referralCode?: string; turnstileToken?: string; acceptedTerms?: boolean }) =>
@@ -513,6 +531,12 @@ export const API = {
       campaign: { name: string; slug: string; startsAt: string; endsAt: string; active: boolean; awarded: boolean } | null;
       leaders: { rank: number; name: string; referralCount: number }[];
     }>('/referral'),
+
+  // ── Points ────────────────────────────────────────────────────────────────
+  getPoints: () => request<PointsSummary>('/points'),
+
+  redeemPoints: (reward: 'boost' | 'pro', listingId?: string) =>
+    request<{ success: boolean; reward: string; boostedUntil?: string; proUntil?: string }>('/points/redeem', 'POST', { reward, listingId }),
 
   claimReferralBoost: (listingId: string) =>
     request<{ success: boolean; boostedUntil: string; monthsApplied: number }>('/referral/claim-boost', 'POST', { listingId }),
