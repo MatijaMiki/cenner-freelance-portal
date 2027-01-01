@@ -8,7 +8,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   PxMenu as Menu, PxClose as X, PxUser as UserIcon, PxLogout as LogOut, PxChevronDown as ChevronDown, PxMessage as MessageSquare,
   PxUser as UserCheck, PxFileText as FileText, PxShoppingBag as ShoppingBag, PxInfoBox as Info, PxGift as Gift,
-  PxShield as Shield,
+  PxShield as Shield, PxStar as Star,
 } from './PixelIcon';
 import AvatarImg from './Avatar';
 import NotificationBell from './NotificationBell';
@@ -305,6 +305,10 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                           <span className="flex h-7 w-7 shrink-0 items-center justify-center border-2 border-ink bg-paper2"><FileText size={14} /></span>
                           {t('Contracts')}
                         </Link>
+                        <Link to="/points" onClick={() => setIsProfileOpen(false)} className="flex items-center gap-3 px-4 py-2.5 font-display text-[14px] font-bold text-ink transition-colors hover:bg-paper2">
+                          <span className="flex h-7 w-7 shrink-0 items-center justify-center border-2 border-ink bg-paper2"><Star size={14} /></span>
+                          {t('Points')}
+                        </Link>
                         <Link to="/referral" onClick={() => setIsProfileOpen(false)} className="flex items-center gap-3 px-4 py-2.5 font-display text-[14px] font-bold text-ink transition-colors hover:bg-paper2">
                           <span className="flex h-7 w-7 shrink-0 items-center justify-center border-2 border-ink bg-brand-green"><Gift size={14} /></span>
                           {t('Refer & Win')}
@@ -451,6 +455,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                     )}
                   </Link>
                   <Link to="/contracts" onClick={() => setIsMenuOpen(false)} className={isHome ? 'block py-2.5 font-display text-base font-bold text-ink' : 'block py-2.5 text-base font-bold text-white'}>{t('Contracts')}</Link>
+                  <Link to="/points" onClick={() => setIsMenuOpen(false)} className={isHome ? 'block py-2.5 font-display text-base font-bold text-ink' : 'block py-2.5 text-base font-bold text-white'}>{t('Points')}</Link>
                   <Link to="/referral" onClick={() => setIsMenuOpen(false)} className={isHome ? 'flex items-center gap-2 py-2.5 font-display text-base font-bold text-ink' : 'flex items-center gap-2 py-2.5 text-base font-bold text-white'}><Gift size={16} className="text-brand-green" />{t('Refer & Win')}</Link>
                   {isAdmin && <Link to="/admin" onClick={() => setIsMenuOpen(false)} className={isHome ? 'flex items-center gap-2 py-2.5 font-display text-base font-bold text-ink' : 'flex items-center gap-2 py-2.5 text-base font-bold text-white'}><Shield size={16} className="text-gray-400" />Admin</Link>}
                   <button onClick={handleLogout} className={isHome ? 'block w-full py-2.5 text-left font-display text-base font-bold text-red-600' : 'block py-2.5 text-base font-bold text-brand-pink w-full text-left'}>{t('Sign out')}</button>
